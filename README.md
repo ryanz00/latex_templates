@@ -2,7 +2,7 @@
 
 Modelos prontos em LaTeX para relatórios de laboratório, listas de exercícios, provas e atividades investigativas.
 
-## Modelos disponíveis
+## Modelos disponíveis (futuramente)
 
 | Modelo | Motor | Descrição | Pasta |
 |---|---|---|---|
